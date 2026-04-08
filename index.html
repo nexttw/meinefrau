@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Für meine Liebe ❤️</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            text-align: center;
+            font-family: 'Comic Sans MS', cursive, sans-serif;
+            background: linear-gradient(to right, pink, violet, lightblue);
+        }
+
+        h1 {
+            margin-top: 50px;
+            font-size: 40px;
+            color: white;
+            text-shadow: 2px 2px 10px red;
+        }
+
+        p {
+            color: white;
+            font-size: 22px;
+            text-shadow: 1px 1px 5px darkred;
+        }
+
+        button {
+            padding: 12px 25px;
+            font-size: 18px;
+            background-color: red;
+            color: white;
+            border: none;
+            border-radius: 10px;
+            margin: 10px;
+            cursor: pointer;
+        }
+
+        input {
+            padding: 10px;
+            font-size: 16px;
+            border-radius: 8px;
+            border: 2px solid red;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Für meine wundervolle Frau ❤️</h1>
+<p>Klicke die Fragen und beantworte sie 💖</p>
+
+<!-- Button 1 -->
+<button onclick="frage1()">Wer ist der schönste Mann der Welt?</button>
+
+<!-- Textfeld für Antwort -->
+<div id="antwort1" style="margin-top: 15px;"></div>
+
+<script>
+    function frage1() {
+        // Eingabe-Feld anzeigen
+        const container = document.getElementById("antwort1");
+        container.innerHTML = `
+            <p>Gib deine Antwort ein:</p>
+            <input type="text" id="eingabe1" placeholder="Deine Antwort">
+            <button onclick="checkAntwort()">Abschicken</button>
+            <p id="feedback1"></p>
+        `;
+    }
+
+    function checkAntwort() {
+        const input = document.getElementById("eingabe1").value.toLowerCase();
+        const feedback = document.getElementById("feedback1");
+
+        if(input === "mohammed") {
+            feedback.innerHTML = "Richtig! 😍❤️ Mein Herz gehört dir!";
+        } else {
+            feedback.innerHTML = "Fast… Versuch nochmal 💖";
+        }
+    }
+</script>
+
+</body>
+</html>
